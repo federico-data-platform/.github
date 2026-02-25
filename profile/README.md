@@ -31,7 +31,7 @@ Simulates a global logistics company consolidating shipment and delivery data to
 - Partitioned data storage
 - Analytics-ready dataset generation
 
-Repo: https://github.com/<ORG>/atlas-logistics-batch-pipeline
+Repo: [atlas-logistics-batch-pipeline](https://github.com/federico-data-platform/atlas-logistics-batch-pipeline.git)
 
 ---
 
