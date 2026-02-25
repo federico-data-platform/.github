@@ -179,7 +179,7 @@ Implements a full lakehouse architecture consolidating orders, payments, shipmen
 
 This project represents the most complete end-to-end data platform in the portfolio.
 
-Repo: https://github.com/<ORG>/aurora-lakehouse
+Repo: [aurora-lakehouse](https://github.com/federico-data-platform/aurora-lakehouse.git)
 
 ---
 
